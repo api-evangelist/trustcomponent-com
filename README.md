@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-TrustComponent VAT Checker validates VAT IDs with audit‑proof evidence, EU‑hosted. It offers features checking, outcomes, registries coverage, qualified checks, reliability with retries, batch & API access, scheduled re‑validation, manual review, results & evidence exports, reports, webhooks, and platform governance support for agencies.
+TrustComponent VAT Checker provides a robust, EU‑hosted service for validating VAT identification numbers across the European Union and beyond. The platform offers real‑time verification, batch processing, detailed audit‑proof evidence, and webhook notifications for integration into financial, compliance, and governmental workflows. It supports data residency in ISO‑27001 certified EU data centers, offers customizable data processing agreements, and includes comprehensive reporting, analytics, and monitoring features tailored for banks, insurers, public bodies, and enterprises seeking reliable tax compliance automation.
 
-**Areas:** Company · VAT · Validation · EU · API
+**Areas:** Company · VAT · Validation · EU · Tax · Compliance · API
 
 ## TrustComponent VAT Checker on APIs.io
 
@@ -104,16 +104,23 @@ Linked-data contexts for the provider's vocabulary.
 
 - [Trustcomponent Com Context](https://apis.io/jsonld/trustcomponent-com/trustcomponent-com-context/)
 
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [TrustComponent VAT Checker Openapi Generated Overlay](https://apis.io/overlays/trustcomponent-com/trustcomponent-com-openapi-generated-overlay/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
 
 - [TrustComponent VAT Checker API Rules](https://apis.io/rules/trustcomponent-com/trustcomponent-com-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [TrustComponent VAT Checker Authentication](https://apis.io/security/trustcomponent-com/trustcomponent-com-authentication/)
 - [TrustComponent VAT Checker Domain Security](https://apis.io/security/trustcomponent-com/trustcomponent-com-domain-security/)
 
 ## Where to find this API
@@ -132,33 +139,33 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 45.4** — developing · rubric 0.28.0 · scored 2026-11-22
+**Kin Score 54.8** — strong · rubric 0.27.0 · scored 2026-12-06
 
 | Facet | Score |
 |---|---|
-| Discoverability | 62.5 |
+| Discoverability | 69.6 |
 | Contract quality | 62.7 |
 | Contract governance | 79.1 |
-| Operational transparency | 26.2 |
-| Developer ergonomics | 14.3 |
-| Access clarity | 36.2 |
+| Operational transparency | 44.7 |
+| Developer ergonomics | 32.6 |
+| Access clarity | 44.7 |
 
-**Agent readiness 32.5** — agent-ready
+**Agent readiness 35.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | — |
 | Event Surface Described | unknown |
-| Agent Skills | — |
-| Well Known Catalog | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -170,7 +177,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Operation Distinctiveness | — |
 | MCP Tool Quality | na |
 
-**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/trustcomponent-com/](https://apis.io/providers/trustcomponent-com/).
 
