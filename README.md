@@ -1,4 +1,4 @@
-# TrustComponent VAT Checker
+# TrustComponent
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,18 +64,20 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-TrustComponent VAT Checker provides a robust, EU‑hosted service for validating VAT identification numbers across the European Union and beyond. The platform offers real‑time verification, batch processing, detailed audit‑proof evidence, and webhook notifications for integration into financial, compliance, and governmental workflows. It supports data residency in ISO‑27001 certified EU data centers, offers customizable data processing agreements, and includes comprehensive reporting, analytics, and monitoring features tailored for banks, insurers, public bodies, and enterprises seeking reliable tax compliance automation.
+TrustComponent (Trustcaptcha GmbH) provides a suite of EU‑hosted web infrastructure services, including the invisible TrustCaptcha bot‑protection widget, TrustMonitoring uptime and heartbeat monitoring, TrustAnalytics privacy‑friendly web analytics, and the Trust VAT Checker for audit‑proof EU VAT ID validation. All services expose REST APIs hosted on api.trustcomponent.com and are documented at docs.trustcomponent.com, offering European businesses secure, compliant, and data‑sovereign solutions.
 
-**Areas:** Company · VAT · Validation · EU · Tax · Compliance · API
+**Areas:** Company · VAT · Validation · EU · CAPTCHA · Monitoring · Analytics
 
-## TrustComponent VAT Checker on APIs.io
+## TrustComponent on APIs.io
 
-Everything profiled for TrustComponent VAT Checker is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/trustcomponent-com/](https://apis.io/providers/trustcomponent-com/)** — or go straight to one of the APIs or properties below.
+Everything profiled for TrustComponent is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/trustcomponent-com/](https://apis.io/providers/trustcomponent-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (4)
 
-- [VAT Checker API](https://apis.io/apis/trustcomponent-com/vat-checker-api/) — VAT Checker API provides endpoints for VAT ID validation, results, batch checks, and webhooks.
-- [TrustComponent VAT Checker API](https://apis.io/apis/trustcomponent-com/trustcomponent-com-api/) — TrustComponent VAT Checker API as documented publicly: 16 operations. Contract generated from the documentation by API Evangelist (2026-11-22); not the…
+- [Trust VAT Checker API](https://apis.io/apis/trustcomponent-com/vat-checker-api/) — Trust VAT Checker API validates EU VAT IDs against official registries with audit-proof evidence, returning validation results for single and batch checks,…
+- [TrustCaptcha API](https://apis.io/apis/trustcomponent-com/trustcaptcha-api/) — TrustCaptcha API lets a backend validate the result of the TrustCaptcha invisible, EU-hosted bot-protection widget, verifying a captcha solution server-side…
+- [TrustComponent Monitoring API](https://apis.io/apis/trustcomponent-com/trustmonitoring-api/) — TrustComponent Monitoring (TrustMonitoring) API receives heartbeat pings from scheduled jobs and services and lets alerts be acknowledged, as part of…
+- [TrustAnalytics API](https://apis.io/apis/trustcomponent-com/trustanalytics-api/) — TrustAnalytics API ingests server-side analytics events and returns privacy-friendly website statistics such as overviews, timeseries, breakdowns,…
 
 ### Published properties
 
@@ -104,30 +106,24 @@ Linked-data contexts for the provider's vocabulary.
 
 - [Trustcomponent Com Context](https://apis.io/jsonld/trustcomponent-com/trustcomponent-com-context/)
 
-#### Overlays (1)
-
-OpenAPI overlays, including conversational phrasing for each operation.
-
-- [TrustComponent VAT Checker Openapi Generated Overlay](https://apis.io/overlays/trustcomponent-com/trustcomponent-com-openapi-generated-overlay/)
-
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
 
-- [TrustComponent VAT Checker API Rules](https://apis.io/rules/trustcomponent-com/trustcomponent-com-rules/)
+- [TrustComponent API Rules](https://apis.io/rules/trustcomponent-com/trustcomponent-com-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [TrustComponent VAT Checker Authentication](https://apis.io/security/trustcomponent-com/trustcomponent-com-authentication/)
-- [TrustComponent VAT Checker Domain Security](https://apis.io/security/trustcomponent-com/trustcomponent-com-domain-security/)
+- [TrustComponent Authentication](https://apis.io/security/trustcomponent-com/trustcomponent-com-authentication/)
+- [TrustComponent Domain Security](https://apis.io/security/trustcomponent-com/trustcomponent-com-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.trustcomponent.com/en/products/vat-checker)
+- [Website](https://www.trustcomponent.com/)
 - [Documentation](https://docs.trustcomponent.com/api/tax-validation/)
 - [Pricing](https://www.trustcomponent.com/en/products/vat-checker/pricing)
 - [Sign up](https://id.trustcomponent.com/signup?product=vatchecker&cta=get-started)
@@ -139,18 +135,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 54.8** — strong · rubric 0.27.0 · scored 2026-12-06
+**Kin Score 38.2** — thin · rubric 0.30.0 · scored 2026-12-07
 
 | Facet | Score |
 |---|---|
-| Discoverability | 69.6 |
-| Contract quality | 62.7 |
-| Contract governance | 79.1 |
-| Operational transparency | 44.7 |
+| Discoverability | 75.0 |
+| Contract quality | 34.2 |
+| Contract governance | 22.0 |
+| Operational transparency | 40.5 |
 | Developer ergonomics | 32.6 |
-| Access clarity | 44.7 |
+| Access clarity | 36.2 |
 
-**Agent readiness 35.5** — agent-ready
+**Agent readiness 31.0** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -161,11 +157,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | unknown |
+| Event Surface Described | verified |
 | Agent Skills | unknown |
-| Well Known Catalog | yes |
+| Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -176,8 +172,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | — |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | served (partial credit) |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/trustcomponent-com/](https://apis.io/providers/trustcomponent-com/).
 
@@ -185,7 +185,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TrustComponent VAT Checker: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TrustComponent: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
